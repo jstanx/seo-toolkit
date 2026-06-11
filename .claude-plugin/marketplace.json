@@ -1,0 +1,70 @@
+{
+  "name": "seo-toolkit",
+  "owner": {
+    "name": "Jason Stanley",
+    "url": "https://github.com/jstanx"
+  },
+  "metadata": {
+    "description": "Search Engine Optimization (SEO) skills — earn organic visibility, topical authority, and sustainable search traffic across Google, Bing, and every surface where search intent lives.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "seo-toolkit",
+      "description": "A growing, end-to-end library of Search Engine Optimization skills: strategy, technical, on-page, content, authority, semantic, local, ecommerce, specialized, and measurement.",
+      "homepage": "https://github.com/jstanx/seo-toolkit",
+      "repository": "https://github.com/jstanx/seo-toolkit",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/seo-foundation",
+        "./skills/keyword-research",
+        "./skills/serp-analysis",
+        "./skills/seo-competitive-analysis",
+        "./skills/technical-seo-audit",
+        "./skills/core-web-vitals",
+        "./skills/site-architecture",
+        "./skills/internal-linking",
+        "./skills/javascript-seo",
+        "./skills/crawl-budget-management",
+        "./skills/site-migration",
+        "./skills/mobile-seo",
+        "./skills/indexation-control",
+        "./skills/redirects-and-status-codes",
+        "./skills/on-page-optimization",
+        "./skills/content-strategy",
+        "./skills/content-briefs",
+        "./skills/content-audit-refresh",
+        "./skills/featured-snippet-optimization",
+        "./skills/image-seo",
+        "./skills/schema-markup",
+        "./skills/keyword-cannibalization",
+        "./skills/seo-content-writing",
+        "./skills/eeat-optimization",
+        "./skills/link-building-strategy",
+        "./skills/link-outreach",
+        "./skills/backlink-profile-analysis",
+        "./skills/digital-pr-seo",
+        "./skills/entity-seo",
+        "./skills/topical-authority",
+        "./skills/local-seo-foundation",
+        "./skills/google-business-profile",
+        "./skills/local-citations-reviews",
+        "./skills/ecommerce-seo",
+        "./skills/product-page-seo",
+        "./skills/faceted-navigation",
+        "./skills/international-seo",
+        "./skills/programmatic-seo",
+        "./skills/video-seo",
+        "./skills/google-discover",
+        "./skills/enterprise-seo",
+        "./skills/news-publisher-seo",
+        "./skills/seo-tracking-setup",
+        "./skills/search-console-mastery",
+        "./skills/seo-reporting-roi",
+        "./skills/seo-experimentation",
+        "./skills/algorithm-update-response"
+      ]
+    }
+  ]
+}

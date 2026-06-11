@@ -1,0 +1,11 @@
+{
+  "name": "seo-toolkit",
+  "description": "A growing library of Search Engine Optimization (SEO) skills — practical playbooks for earning organic visibility, topical authority, and sustainable search traffic across Google, Bing, and every surface where search intent lives.",
+  "version": "0.1.0",
+  "homepage": "https://github.com/jstanx/seo-toolkit",
+  "repository": "https://github.com/jstanx/seo-toolkit",
+  "author": {
+    "name": "Jason Stanley",
+    "url": "https://github.com/jstanx"
+  }
+}
